@@ -1,0 +1,15 @@
+{
+    "input_dim": 79,
+    "latent_dim": 8,
+    "dropout_rate": 0.4,
+    "w1_mse": 1.0,
+    "w2_bce": 3.0,
+    "best_epoch_val_f1_score": 0.9945991442800028,
+    "metrics_at_f1_optimal_threshold": {
+        "threshold": 0.6556189656257629,
+        "precision": 0.9971169397370087,
+        "recall": 0.9920940320436578,
+        "f1_score": 0.9945991442800028,
+        "accuracy": 0.9947818475626178
+    }
+}
